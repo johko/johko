@@ -1,12 +1,15 @@
 ## Hey 👋
 
-I'm Johannes, a Machine Learning enthusiast from Germany, currently working as Data Scientist for celebrate company.
+I'm Johannes, a Machine Learning enthusiast from Germany, currently working as AI Lead for TEQYARD in Braunschweig, Germany.
 
 I'm especially interested in:
-- 📸 Computer Vision
-- 👯‍♂️ Multimodal Models
+- 👯‍♂️Leadership Principles
+- 📸 Multimodal Models
 - 🧑‍🏫 ML/AI Education
 - 👷 Applied AI
+
+You can meet me at many Python conferences in Europe and sometimes around the world ;) 
+Feel free to say "Hi" and I'll make sure to say "Hi" back 👋
 
 
 
